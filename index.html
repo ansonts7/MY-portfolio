@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anson T S — Portfolio</title>
+  <meta name="description" content="Anson T S — MCA student building machine learning and web systems focused on early detection: healthcare prediction, fraud detection, and damage assessment.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grid-bg" aria-hidden="true"></div>
+<div class="orb orb-1" aria-hidden="true"></div>
+<div class="orb orb-2" aria-hidden="true"></div>
+<div class="orb orb-3" aria-hidden="true"></div>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="header-inner">
+    <a href="#home" class="logo" aria-label="Anson T S — home">
+      <span class="logo-mark">AT</span>
+      <span class="logo-status" aria-hidden="true">
+        <span class="dot"></span>ONLINE
+      </span>
+    </a>
+    <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="main-nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ======= HERO ======= -->
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <div class="hero-layout">
+
+        <!-- Left: Copy -->
+        <div class="hero-left">
+          <p class="eyebrow">
+            <span class="eyebrow-tick">◆</span>
+            MCA Student · SCMS School of Engineering &amp; Technology
+          </p>
+          <h1 class="hero-title">
+            <span class="line">Anson</span>
+            <span class="line">T S</span>
+          </h1>
+          <p class="hero-tagline">
+            I build systems that catch what shouldn't be missed —
+            in a heartbeat, a claim, or a dented bumper.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View projects →</a>
+            <a href="#contact" class="btn btn-ghost">Get in touch</a>
+          </div>
+        </div>
+
+        <!-- Right: Visual cards -->
+        <div class="hero-right">
+
+          <!-- ECG Card -->
+          <div class="hero-card waveform-wrap">
+            <div class="waveform-header">
+              <span class="waveform-title">Cardiac Monitor · Live Feed</span>
+              <span class="status-badge">
+                <span class="dot"></span>DETECTED
+              </span>
+            </div>
+            <svg viewBox="0 0 1000 140" preserveAspectRatio="none" class="waveform" aria-hidden="true">
+              <line x1="0" y1="70" x2="1000" y2="70" class="wave-grid" />
+              <path id="wavePath" class="wave-path"
+                d="M0,70 L120,70 L145,20 L165,120 L190,70 L340,70 L365,35 L385,105 L410,70 L560,70 L585,15 L605,125 L630,70 L780,70 L805,40 L825,100 L850,70 L1000,70" />
+            </svg>
+          </div>
+
+          <!-- Contact chips -->
+          <div class="hero-contacts">
+            <a href="tel:+917356773651" class="meta-chip">
+              <span class="chip-icon">📞</span>
+              <span class="chip-content">
+                <span class="chip-label">Phone</span>
+                <span class="chip-value">+91 73567 73651</span>
+              </span>
+            </a>
+            <a href="mailto:ansonts78@gmail.com" class="meta-chip">
+              <span class="chip-icon">✉️</span>
+              <span class="chip-content">
+                <span class="chip-label">Email</span>
+                <span class="chip-value">ansonts78@gmail.com</span>
+              </span>
+            </a>
+            <span class="meta-chip meta-chip--static">
+              <span class="chip-icon">📍</span>
+              <span class="chip-content">
+                <span class="chip-label">Location</span>
+                <span class="chip-value">Chendamangalam, Kerala</span>
+              </span>
+            </span>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= ABOUT ======= -->
+  <section class="about" id="about">
+    <div class="section-inner">
+      <p class="section-tag">01 · About</p>
+      <div class="about-grid">
+        <h2 class="about-lead">
+          A graduate who'd rather build the system that flags the problem
+          <em>early</em> than the one that reacts to it late.
+        </h2>
+        <div class="about-body">
+          <p>
+            I'm currently finishing my Master of Computer Applications at SCMS
+            School of Engineering and Technology, after a Bachelor's in the same
+            field from STAS, Edappally. Across three years of coursework and
+            projects, I kept gravitating toward the same kind of problem: given
+            messy real-world data, can a system decide fast enough and
+            accurately enough to matter — for a patient, a health worker, or an
+            insurance claim?
+          </p>
+          <p>
+            That's shown up as a heart-disease risk predictor, a rural
+            healthcare coordination platform, and an AI system that reviews
+            insurance claims and vehicle damage. I want to keep working at that
+            intersection — machine learning, computer vision, and practical web
+            systems — somewhere that treats learning as part of the job, not a
+            phase before it.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= EDUCATION ======= -->
+  <section class="education" id="education">
+    <div class="section-inner">
+      <p class="section-tag">02 · Education</p>
+      <h2 class="section-title">Academic Timeline</h2>
+
+      <ol class="timeline">
+        <li class="timeline-item is-current">
+          <div class="timeline-year">2024 — Present</div>
+          <div class="timeline-body">
+            <h3>Master of Computer Applications</h3>
+            <p>SCMS School of Engineering and Technology, Karukutty</p>
+            <span class="timeline-flag">
+              <span class="dot" style="width:5px;height:5px;background:var(--accent);box-shadow:none;"></span>
+              In Progress
+            </span>
+          </div>
+        </li>
+        <li class="timeline-item">
+          <div class="timeline-year">2021 — 2024</div>
+          <div class="timeline-body">
+            <h3>Bachelor of Computer Applications</h3>
+            <p>School of Technology and Applied Science (STAS), Edappally</p>
+          </div>
+        </li>
+        <li class="timeline-item">
+          <div class="timeline-year">2019 — 2021</div>
+          <div class="timeline-body">
+            <h3>Higher Secondary — Science (PCB, Maths)</h3>
+            <p>VCSHSS, Puthenvelikara · Board: HSE, Kerala</p>
+          </div>
+        </li>
+        <li class="timeline-item">
+          <div class="timeline-year">2019</div>
+          <div class="timeline-body">
+            <h3>Matriculation (ICSE)</h3>
+            <p>Mary Ward English Medium School, Puthenvelikara · Board: ICSE, New Delhi</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ======= PROJECTS ======= -->
+  <section class="projects" id="projects">
+    <div class="section-inner">
+      <p class="section-tag">03 · Projects</p>
+      <h2 class="section-title">Case Files</h2>
+
+      <div class="case-list">
+
+        <article class="case-card">
+          <div class="case-glow"></div>
+          <div class="case-scan" aria-hidden="true"></div>
+          <div class="case-content">
+            <div class="case-head">
+              <span class="case-id">CASE / 03</span>
+              <span class="case-status case-status--live">● ACTIVE</span>
+            </div>
+            <h3>Insurance Fraud Detection &amp; Auto Damage Assessment</h3>
+            <p class="case-meta">SCMS School of Engineering and Technology · MCA Main Project · Jan – Jun 2026</p>
+            <p class="case-desc">
+              An AI-powered web application that reviews insurance claims for
+              signs of fraud and reads vehicle damage from photos using computer
+              vision. It automates repair-cost estimation and flags claims worth
+              a closer look, cutting down manual assessment time.
+            </p>
+          </div>
+          <div class="case-aside">
+            <div class="case-number">03</div>
+            <ul class="case-tags">
+              <li>Machine Learning</li>
+              <li>Computer Vision</li>
+              <li>Python</li>
+              <li>Web App</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="case-card">
+          <div class="case-glow"></div>
+          <div class="case-scan" aria-hidden="true"></div>
+          <div class="case-content">
+            <div class="case-head">
+              <span class="case-id">CASE / 02</span>
+              <span class="case-status case-status--done">✓ DEPLOYED</span>
+            </div>
+            <h3>Panchayath Health Care Platform</h3>
+            <p class="case-meta">SCMS School of Engineering and Technology · MCA Mini Project · Aug 2025</p>
+            <p class="case-desc">
+              A web platform that connects panchayath admins, health centers,
+              ASHA workers, and residents. It automates vaccination reminders,
+              tracks maternal and child health records, and makes government
+              health schemes easier to find and use.
+            </p>
+          </div>
+          <div class="case-aside">
+            <div class="case-number">02</div>
+            <ul class="case-tags">
+              <li>Web Development</li>
+              <li>Healthcare</li>
+              <li>Database Design</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="case-card">
+          <div class="case-glow"></div>
+          <div class="case-scan" aria-hidden="true"></div>
+          <div class="case-content">
+            <div class="case-head">
+              <span class="case-id">CASE / 01</span>
+              <span class="case-status case-status--done">✓ DEPLOYED</span>
+            </div>
+            <h3>Heart Disease Prediction System</h3>
+            <p class="case-meta">STAS, Edappally · BCA Main Project · Jan 2024</p>
+            <p class="case-desc">
+              A machine learning system that analyzes a user's health data and
+              estimates heart-disease risk in real time, giving quick guidance
+              that can support earlier detection in urgent situations.
+            </p>
+          </div>
+          <div class="case-aside">
+            <div class="case-number">01</div>
+            <ul class="case-tags">
+              <li>Machine Learning</li>
+              <li>Python</li>
+              <li>Healthcare</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= SKILLS ======= -->
+  <section class="skills" id="skills">
+    <div class="section-inner">
+      <p class="section-tag">04 · Skills</p>
+      <h2 class="section-title">Capabilities</h2>
+
+      <div class="skills-layout">
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Languages</h3>
+            <ul class="skill-tags">
+              <li>Python</li>
+              <li>Java</li>
+              <li>C</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Web</h3>
+            <ul class="skill-tags">
+              <li>HTML / CSS</li>
+              <li>JavaScript</li>
+              <li>Web Development</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Applied ML</h3>
+            <ul class="skill-tags">
+              <li>Machine Learning</li>
+              <li>Computer Vision</li>
+              <li>Data Analysis</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Working Style</h3>
+            <ul class="skill-tags">
+              <li>Leadership</li>
+              <li>Team Management</li>
+              <li>Fast Adaptation</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="certs-panel">
+          <div class="certs">
+            <h3>Certifications</h3>
+            <ul class="certs-list">
+              <li>
+                <span class="cert-mark">✓</span>
+                NPTEL — Joy of Computing using Python
+              </li>
+              <li>
+                <span class="cert-mark">✓</span>
+                Basic Network Concepts
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======= CONTACT ======= -->
+  <section class="contact" id="contact">
+    <div class="section-inner">
+      <p class="section-tag">05 · Contact</p>
+      <div class="contact-layout">
+
+        <div class="contact-intro">
+          <h2 class="section-title">Let's talk</h2>
+          <p class="contact-lead">
+            Open to internships, junior developer roles, and ML-focused work.
+            The fastest way to reach me is email or phone — I respond the same day.
+          </p>
+          <div class="contact-cta-row">
+            <a href="mailto:ansonts78@gmail.com" class="btn btn-primary">Send an email →</a>
+          </div>
+        </div>
+
+        <div class="contact-cards">
+          <a href="mailto:ansonts78@gmail.com" class="contact-card">
+            <span class="contact-icon">✉️</span>
+            <div class="contact-info">
+              <span class="chip-label">Email</span>
+              <span class="contact-value">ansonts78@gmail.com</span>
+            </div>
+          </a>
+          <a href="tel:+917356773651" class="contact-card">
+            <span class="contact-icon">📞</span>
+            <div class="contact-info">
+              <span class="chip-label">Phone</span>
+              <span class="contact-value">+91 73567 73651</span>
+            </div>
+          </a>
+          <span class="contact-card contact-card--static">
+            <span class="contact-icon">📍</span>
+            <div class="contact-info">
+              <span class="chip-label">Address</span>
+              <span class="contact-value">Thaiparambil House, V P Thuruth,<br>Chendamangalam P.O, Kerala</span>
+            </div>
+          </span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="section-inner footer-inner">
+    <span>© <span id="year"></span> Anson T S · All rights reserved</span>
+    <span class="footer-signal"><span class="dot"></span> Built locally · Kerala, India</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
